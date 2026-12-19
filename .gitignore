@@ -1,0 +1,15 @@
+# Personal data: never commit
+config/profile.json
+data/*
+!data/.gitkeep
+logs/
+*.docx
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

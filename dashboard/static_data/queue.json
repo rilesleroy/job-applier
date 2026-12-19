@@ -1,0 +1,1271 @@
+{
+ "generated_at": "2026-12-18T14:48:39-08:00",
+ "profile": "profile.template.json (redacted)",
+ "drafting": "offline (answer bank + scaffolds)",
+ "config_banned_term_hits": [],
+ "roles": [
+  {
+   "row": 2,
+   "company": "GitLab",
+   "title": "Senior Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+   "application_url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+   "ats": "greenhouse",
+   "automation": "supported",
+   "status_live": "live",
+   "live_reason": "HTTP 200",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_GitLab_Senior_Backend_Engineer.pdf"
+   },
+   "mapped_fields": [
+    {
+     "label": "First Name",
+     "kind": "text",
+     "id": "first_name",
+     "name": "first_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.first_name",
+     "value": "Jane",
+     "status": "ok"
+    },
+    {
+     "label": "Last Name",
+     "kind": "text",
+     "id": "last_name",
+     "name": "last_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.last_name",
+     "value": "Doe",
+     "status": "ok"
+    },
+    {
+     "label": "Email",
+     "kind": "text",
+     "id": "email",
+     "name": "email",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.email",
+     "value": "[redacted email]",
+     "status": "ok"
+    },
+    {
+     "label": "Phone",
+     "kind": "text",
+     "id": "phone",
+     "name": "phone",
+     "required": false,
+     "options": [],
+     "profile_key": "contact.phone",
+     "value": "[redacted phone]",
+     "status": "ok"
+    },
+    {
+     "label": "Resume/CV",
+     "kind": "file",
+     "id": "resume",
+     "name": "resume",
+     "required": true,
+     "options": [],
+     "profile_key": "resume_file",
+     "value": "Jane_Doe_Resume_GitLab_Senior_Backend_Engineer.pdf",
+     "status": "ok"
+    },
+    {
+     "label": "Cover Letter",
+     "kind": "file",
+     "id": "cover_letter",
+     "name": "cover_letter",
+     "required": false,
+     "options": [],
+     "profile_key": "cover_letter",
+     "value": null,
+     "status": "skip_optional"
+    },
+    {
+     "label": "LinkedIn Profile",
+     "kind": "text",
+     "id": "question_39307386002",
+     "name": "question_39307386002",
+     "required": false,
+     "options": [],
+     "profile_key": "links.linkedin",
+     "value": "[redacted LinkedIn]",
+     "status": "ok"
+    },
+    {
+     "label": "What's the name you'd prefer us to use throughout the interview process?",
+     "kind": "text",
+     "id": "question_39307387002",
+     "name": "question_39307387002",
+     "required": false,
+     "options": [],
+     "profile_key": "contact.preferred_name",
+     "value": "Jane",
+     "status": "ok"
+    },
+    {
+     "label": "What is your current country of residence?",
+     "kind": "combobox",
+     "id": "question_39307388002",
+     "name": "question_39307388002",
+     "required": true,
+     "options": "[197 options]",
+     "profile_key": "location.country",
+     "value": "United States of America",
+     "status": "ok"
+    },
+    {
+     "label": "Are you located in the US or Canada?",
+     "kind": "combobox",
+     "id": "question_39307389002",
+     "name": "question_39307389002",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "location.country",
+     "value": "Yes",
+     "status": "ok"
+    },
+    {
+     "label": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?",
+     "kind": "combobox",
+     "id": "question_39307390002",
+     "name": "question_39307390002",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "employment_history_questions.subject_to_noncompete_or_restrictions",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+     "kind": "combobox",
+     "id": "question_39307392002",
+     "name": "question_39307392002",
+     "required": true,
+     "options": [
+      "No",
+      "Yes, Netherlands Highly Skilled Migrant Visa",
+      "Yes, Ireland Highly Skilled Worker Visa",
+      "Yes, EU Blue Card",
+      "Yes, USMCA Professional (TN) Visa (USA)",
+      "Yes, F-1 Visa OPT (USA)",
+      "Yes, but not one of the visas listed here"
+     ],
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Have you previously worked at or consulted for GitLab?",
+     "kind": "combobox",
+     "id": "question_39307393002",
+     "name": "question_39307393002",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "employment_history_questions.previously_worked_at_company_default",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Country",
+     "kind": "combobox",
+     "id": "country",
+     "name": "",
+     "required": false,
+     "options": [],
+     "profile_key": "location.country",
+     "value": "United States",
+     "status": "ok"
+    }
+   ],
+   "eeo_fields": [
+    {
+     "label": "Veteran Status",
+     "kind": "combobox",
+     "id": "veteran_status",
+     "name": "veteran_status",
+     "required": false,
+     "options": [
+      "I don't wish to answer",
+      "I identify as one or more of the classifications of a protected veteran",
+      "I am not a protected veteran"
+     ],
+     "profile_key": "eeo_self_id.veteran_status",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Race",
+     "kind": "combobox",
+     "id": "race",
+     "name": "race",
+     "required": false,
+     "options": [
+      "Decline To Self Identify",
+      "Two or More Races",
+      "Native Hawaiian or Other Pacific Islander",
+      "White",
+      "Hispanic or Latino",
+      "Black or African American",
+      "Asian",
+      "American Indian or Alaskan Native"
+     ],
+     "profile_key": "eeo_self_id.race_ethnicity",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Gender",
+     "kind": "combobox",
+     "id": "gender",
+     "name": "gender",
+     "required": false,
+     "options": [
+      "Decline To Self Identify",
+      "Female",
+      "Male"
+     ],
+     "profile_key": "eeo_self_id.gender",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Are you Hispanic/Latino?",
+     "kind": "combobox",
+     "id": "hispanic_ethnicity",
+     "name": "",
+     "required": false,
+     "options": [],
+     "profile_key": "eeo_self_id.hispanic_latino",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    }
+   ],
+   "questions": [
+    {
+     "label": "It is important to us to create an accessible and inclusive interview experience. Please let us know if there are any adjustments we can make to assist you during the hiring and interview process.",
+     "kind": "text",
+     "id": "question_39307391002",
+     "name": "question_39307391002",
+     "required": false,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "none",
+     "scaffold": null,
+     "status": "NEEDS_DRAFT"
+    },
+    {
+     "label": "Please share links of any open source projects you own or have made contributions to",
+     "kind": "textarea",
+     "id": "question_39307394002",
+     "name": "question_39307394002",
+     "required": true,
+     "options": [],
+     "profile_key": null,
+     "answer": "https://github.com/janedoe",
+     "source": "answer_bank:open_source_links",
+     "status": "needs_review"
+    },
+    {
+     "label": "What is your primary programming language and/or framework?",
+     "kind": "text",
+     "id": "question_39307395002",
+     "name": "question_39307395002",
+     "required": true,
+     "options": [],
+     "profile_key": null,
+     "answer": "Python, with TypeScript for front-end and integration work.",
+     "source": "answer_bank:primary_language",
+     "status": "needs_review"
+    }
+   ],
+   "needs_confirm": [
+    {
+     "label": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?",
+     "profile_key": "employment_history_questions.subject_to_noncompete_or_restrictions",
+     "required": true
+    },
+    {
+     "label": "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "required": true
+    },
+    {
+     "label": "Have you previously worked at or consulted for GitLab?",
+     "profile_key": "employment_history_questions.previously_worked_at_company_default",
+     "required": true
+    }
+   ],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "required profile answers unconfirmed"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 15,
+   "company": "Swarm Aero",
+   "title": "Software Engineer, Autonomy",
+   "url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa",
+   "application_url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa/application",
+   "ats": "ashby",
+   "automation": "supported",
+   "status_live": "live",
+   "live_reason": "HTTP 200",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_Swarm_Aero_Software_Engineer_Autonomy.pdf"
+   },
+   "mapped_fields": [
+    {
+     "label": "Name",
+     "kind": "text",
+     "id": "_systemfield_name",
+     "name": "_systemfield_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.full_name",
+     "value": "Jane Doe",
+     "status": "ok"
+    },
+    {
+     "label": "Email",
+     "kind": "email",
+     "id": "_systemfield_email",
+     "name": "_systemfield_email",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.email",
+     "value": "[redacted email]",
+     "status": "ok"
+    },
+    {
+     "label": "Resume/CV",
+     "kind": "file",
+     "id": "_systemfield_resume",
+     "name": "",
+     "required": true,
+     "options": [],
+     "profile_key": "resume_file",
+     "value": "Jane_Doe_Resume_Swarm_Aero_Software_Engineer_Autonomy.pdf",
+     "status": "ok"
+    },
+    {
+     "label": "Phone Number",
+     "kind": "tel",
+     "id": "811fc305-b860-4b78-acb9-b4cfa0dda73c",
+     "name": "811fc305-b860-4b78-acb9-b4cfa0dda73c",
+     "required": false,
+     "options": [],
+     "profile_key": "contact.phone",
+     "value": "[redacted phone]",
+     "status": "ok"
+    },
+    {
+     "label": "Location",
+     "kind": "combobox",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [],
+     "profile_key": "location.city_state",
+     "value": "San Diego, CA",
+     "status": "ok"
+    },
+    {
+     "label": "Are you legally authorized to work in the United States?",
+     "kind": "yesno",
+     "id": "",
+     "name": "e514695b-4a84-47f0-b60e-b131aa928698",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "work_authorization.authorized_to_work_us",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Do you now, or will you in the future, require visa sponsorship to maintain your work authorization?",
+     "kind": "yesno",
+     "id": "",
+     "name": "92b35274-cb7d-4620-95a1-d160e9f3bfce",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Do you meet the citizenship requirements to obtain a U.S. security clearance?",
+     "kind": "yesno",
+     "id": "",
+     "name": "9d1807f8-62d1-4777-a76b-c8eda1601fff",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "work_authorization.citizenship_or_clearance_eligibility",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    }
+   ],
+   "eeo_fields": [],
+   "questions": [
+    {
+     "label": "Social Media",
+     "kind": "url",
+     "id": "3c99e4b4-b900-4dc7-90f9-446469d5a017",
+     "name": "3c99e4b4-b900-4dc7-90f9-446469d5a017",
+     "required": false,
+     "options": [],
+     "profile_key": null,
+     "value": null,
+     "status": "optional_unanswered"
+    }
+   ],
+   "needs_confirm": [
+    {
+     "label": "Are you legally authorized to work in the United States?",
+     "profile_key": "work_authorization.authorized_to_work_us",
+     "required": true
+    },
+    {
+     "label": "Do you now, or will you in the future, require visa sponsorship to maintain your work authorization?",
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "required": true
+    },
+    {
+     "label": "Do you meet the citizenship requirements to obtain a U.S. security clearance?",
+     "profile_key": "work_authorization.citizenship_or_clearance_eligibility",
+     "required": true
+    }
+   ],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "required profile answers unconfirmed"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 17,
+   "company": "LMI",
+   "title": "Full Stack Engineer - AI Applications",
+   "url": "https://careers-lmi.icims.com/jobs/15118/full-stack-engineer---ai-applications/job",
+   "application_url": "https://careers-lmi.icims.com/jobs/15118/full-stack-engineer---ai-applications/job",
+   "ats": "icims",
+   "automation": "assisted_manual",
+   "status_live": "unknown",
+   "live_reason": "HTTP 504",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_LMI_Full_Stack_Engineer_AI_Applications.pdf"
+   },
+   "mapped_fields": [],
+   "eeo_fields": [],
+   "questions": [],
+   "needs_confirm": [],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "posting unknown"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 18,
+   "company": "Reddit",
+   "title": "Senior Software Engineer, AI & Science Platform",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8411613",
+   "application_url": "https://job-boards.greenhouse.io/reddit/jobs/8411613",
+   "ats": "greenhouse",
+   "automation": "supported",
+   "status_live": "closed",
+   "live_reason": "Greenhouse API HTTP 404",
+   "resume": {
+    "status": "matched",
+    "method": "fuzzy",
+    "filename": "Jane_Doe_Resume_Reddit_Senior_Software_Engineer_AI_Science_Platform.pdf"
+   },
+   "mapped_fields": [],
+   "eeo_fields": [],
+   "questions": [],
+   "needs_confirm": [],
+   "dealbreakers": [
+    {
+     "rule": "contract_role",
+     "severity": "warn",
+     "scope": "posting",
+     "message": "Contract role",
+     "evidence": "for is no longer open. Current Openings at Reddit Search Department Select... Office Select... 176 jobs Community Job Community Manager, Dutch Speaking (Contract) Remote - The Netherlands Community Manager \u2013 French Speaking (12-Month Contra"
+    }
+   ],
+   "banned_term_violations": [],
+   "blockers": [
+    "posting closed"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 21,
+   "company": "MongoDB",
+   "title": "Software Engineer 3, Agentic Integrations",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
+   "application_url": "https://job-boards.greenhouse.io/embed/job_app?for=mongodb&token=8406812",
+   "ats": "greenhouse",
+   "automation": "supported",
+   "status_live": "live",
+   "live_reason": "HTTP 200",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_MongoDB_Software_Engineer_3_Agentic_Integrations.pdf"
+   },
+   "mapped_fields": [
+    {
+     "label": "First Name",
+     "kind": "text",
+     "id": "first_name",
+     "name": "first_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.first_name",
+     "value": "Jane",
+     "status": "ok"
+    },
+    {
+     "label": "Last Name",
+     "kind": "text",
+     "id": "last_name",
+     "name": "last_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.last_name",
+     "value": "Doe",
+     "status": "ok"
+    },
+    {
+     "label": "Email",
+     "kind": "text",
+     "id": "email",
+     "name": "email",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.email",
+     "value": "[redacted email]",
+     "status": "ok"
+    },
+    {
+     "label": "Phone",
+     "kind": "text",
+     "id": "phone",
+     "name": "phone",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.phone",
+     "value": "[redacted phone]",
+     "status": "ok"
+    },
+    {
+     "label": "Resume/CV",
+     "kind": "file",
+     "id": "resume",
+     "name": "resume",
+     "required": true,
+     "options": [],
+     "profile_key": "resume_file",
+     "value": "Jane_Doe_Resume_MongoDB_Software_Engineer_3_Agentic_Integrations.pdf",
+     "status": "ok"
+    },
+    {
+     "label": "Cover Letter",
+     "kind": "file",
+     "id": "cover_letter",
+     "name": "cover_letter",
+     "required": false,
+     "options": [],
+     "profile_key": "cover_letter",
+     "value": null,
+     "status": "skip_optional"
+    },
+    {
+     "label": "Preferred Name",
+     "kind": "text",
+     "id": "question_71006635",
+     "name": "question_71006635",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.preferred_name",
+     "value": "Jane",
+     "status": "ok"
+    },
+    {
+     "label": "Website",
+     "kind": "text",
+     "id": "question_71006636",
+     "name": "question_71006636",
+     "required": false,
+     "options": [],
+     "profile_key": "links.website",
+     "value": null,
+     "status": "skip_optional"
+    },
+    {
+     "label": "LinkedIn Profile",
+     "kind": "text",
+     "id": "question_71006637",
+     "name": "question_71006637",
+     "required": false,
+     "options": [],
+     "profile_key": "links.linkedin",
+     "value": "[redacted LinkedIn]",
+     "status": "ok"
+    },
+    {
+     "label": "How did you learn about this job?",
+     "kind": "combobox",
+     "id": "question_71006639",
+     "name": "question_71006639",
+     "required": false,
+     "options": "[29 options]",
+     "profile_key": "employment_history_questions.how_did_you_hear_default",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Will you now or in the future require employment sponsorship?",
+     "kind": "combobox",
+     "id": "question_71006642",
+     "name": "question_71006642",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Have you ever worked at MongoDB before?",
+     "kind": "combobox",
+     "id": "question_71006643",
+     "name": "question_71006643",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "employment_history_questions.previously_worked_at_company_default",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "Location",
+     "kind": "text",
+     "id": "location",
+     "name": "location",
+     "required": true,
+     "options": [],
+     "profile_key": "location.city_state",
+     "value": "San Diego, CA",
+     "status": "ok"
+    },
+    {
+     "label": "Country",
+     "kind": "combobox",
+     "id": "country",
+     "name": "",
+     "required": true,
+     "options": [],
+     "profile_key": "location.country",
+     "value": "United States",
+     "status": "ok"
+    }
+   ],
+   "eeo_fields": [
+    {
+     "label": "Gender",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "Male",
+      "Female",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.gender",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Gender Identity",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "Woman",
+      "Man",
+      "Non Binary",
+      "I want to self describe",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.gender",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Race",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "Asian",
+      "Black or African American",
+      "Latinx or Hispanic",
+      "Native American or Alaska Native",
+      "Native Hawaiian or Pacific Islander",
+      "Two or more races",
+      "White",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.race_ethnicity",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Are you Hispanic/Latino?",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "Yes",
+      "No",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.hispanic_latino",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Veteran Status",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "I am not a protected veteran",
+      "I identify as one or more of the classifications of a protected veteran",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.veteran_status",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Disability Status",
+     "kind": "multi_value_single_select",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [
+      "Yes, I have a disability, or have had one in the past",
+      "No, I do not have a disability and have not had one in the past",
+      "I don't wish to answer"
+     ],
+     "profile_key": "eeo_self_id.disability_status",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    }
+   ],
+   "questions": [
+    {
+     "label": "Would you like to stay up to date with MongoDB Culture and Careers content?",
+     "kind": "combobox",
+     "id": "question_71006638",
+     "name": "question_71006638",
+     "required": false,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": null,
+     "value": null,
+     "status": "optional_unanswered"
+    },
+    {
+     "label": "If you answered MongoDB Employee, MongoDB Event, or Other, please specify here:",
+     "kind": "text",
+     "id": "question_71006640",
+     "name": "question_71006640",
+     "required": false,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "none",
+     "scaffold": null,
+     "status": "NEEDS_DRAFT"
+    },
+    {
+     "label": "Receive alerts for similar jobs?",
+     "kind": "combobox",
+     "id": "question_71006641",
+     "name": "question_71006641",
+     "required": false,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": null,
+     "value": null,
+     "status": "optional_unanswered"
+    },
+    {
+     "label": "By checking this box, I consent to MongoDB collecting, storing, and processing my responses to the demographic data surveys above.",
+     "kind": "checkbox",
+     "id": "",
+     "name": "gdpr_demographic_data_consent_given",
+     "required": true,
+     "options": [
+      "By checking this box, I consent to MongoDB collecting, storing, and processing my responses to the demographic data surveys above."
+     ],
+     "profile_key": null,
+     "value": null,
+     "status": "NEEDS_ANSWER"
+    }
+   ],
+   "needs_confirm": [
+    {
+     "label": "How did you learn about this job?",
+     "profile_key": "employment_history_questions.how_did_you_hear_default",
+     "required": false
+    },
+    {
+     "label": "Will you now or in the future require employment sponsorship?",
+     "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+     "required": true
+    },
+    {
+     "label": "Have you ever worked at MongoDB before?",
+     "profile_key": "employment_history_questions.previously_worked_at_company_default",
+     "required": true
+    }
+   ],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "required profile answers unconfirmed",
+    "required questions unanswered"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 34,
+   "company": "Cambium",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.ashbyhq.com/cambium/21d51cec-6990-4a88-82ad-9e9e218d0c86",
+   "application_url": "https://jobs.ashbyhq.com/cambium/21d51cec-6990-4a88-82ad-9e9e218d0c86/application",
+   "ats": "ashby",
+   "automation": "supported",
+   "status_live": "live",
+   "live_reason": "HTTP 200",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_Cambium_Senior_Software_Engineer.pdf"
+   },
+   "mapped_fields": [
+    {
+     "label": "Name",
+     "kind": "text",
+     "id": "_systemfield_name",
+     "name": "_systemfield_name",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.full_name",
+     "value": "Jane Doe",
+     "status": "ok"
+    },
+    {
+     "label": "Email",
+     "kind": "email",
+     "id": "_systemfield_email",
+     "name": "_systemfield_email",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.email",
+     "value": "[redacted email]",
+     "status": "ok"
+    },
+    {
+     "label": "Phone",
+     "kind": "tel",
+     "id": "54db36ed-1075-4bf2-97ae-7d94c6bd1844",
+     "name": "54db36ed-1075-4bf2-97ae-7d94c6bd1844",
+     "required": false,
+     "options": [],
+     "profile_key": "contact.phone",
+     "value": "[redacted phone]",
+     "status": "ok"
+    },
+    {
+     "label": "Resume/CV",
+     "kind": "file",
+     "id": "_systemfield_resume",
+     "name": "",
+     "required": true,
+     "options": [],
+     "profile_key": "resume_file",
+     "value": "Jane_Doe_Resume_Cambium_Senior_Software_Engineer.pdf",
+     "status": "ok"
+    },
+    {
+     "label": "Location",
+     "kind": "combobox",
+     "id": "",
+     "name": "",
+     "required": true,
+     "options": [],
+     "profile_key": "location.city_state",
+     "value": "San Diego, CA",
+     "status": "ok"
+    },
+    {
+     "label": "Linkedin URL",
+     "kind": "text",
+     "id": "a5a66d12-c915-4b02-a3ad-9015c7dac2f2",
+     "name": "a5a66d12-c915-4b02-a3ad-9015c7dac2f2",
+     "required": true,
+     "options": [],
+     "profile_key": "links.linkedin",
+     "value": "[redacted LinkedIn]",
+     "status": "ok"
+    },
+    {
+     "label": "Are you legally authorized to work in the United States?",
+     "kind": "yesno",
+     "id": "",
+     "name": "a182b8ee-59a5-4776-9c71-13292f95e6c0",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "profile_key": "work_authorization.authorized_to_work_us",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    }
+   ],
+   "eeo_fields": [
+    {
+     "label": "Gender",
+     "kind": "radio",
+     "id": "",
+     "name": "1bbb24b9-b8ca-492c-9802-48d3f8a0ff5d__systemfield_eeoc_gender",
+     "required": false,
+     "options": [
+      "Male",
+      "Female",
+      "Decline to self-identify"
+     ],
+     "profile_key": "eeo_self_id.gender",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Race",
+     "kind": "radio",
+     "id": "",
+     "name": "1bbb24b9-b8ca-492c-9802-48d3f8a0ff5d__systemfield_eeoc_race",
+     "required": false,
+     "options": [
+      "Hispanic or Latino",
+      "White (Not Hispanic or Latino)",
+      "Black or African American (Not Hispanic or Latino)",
+      "Native Hawaiian or Other Pacific Islander (Not Hispanic or Latino)",
+      "Asian (Not Hispanic or Latino)",
+      "American Indian or Alaska Native (Not Hispanic or Latino)",
+      "Two or More Races (Not Hispanic or Latino)",
+      "Decline to self-identify"
+     ],
+     "profile_key": "eeo_self_id.race_ethnicity",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    },
+    {
+     "label": "Veteran Status",
+     "kind": "radio",
+     "id": "",
+     "name": "1bbb24b9-b8ca-492c-9802-48d3f8a0ff5d__systemfield_eeoc_veteran_status",
+     "required": false,
+     "options": [
+      "I identify as one or more of the classifications of protected veteran listed above",
+      "I am not a protected veteran",
+      "I decline to self-identify for protected veteran status"
+     ],
+     "profile_key": "eeo_self_id.veteran_status",
+     "value": null,
+     "status": "leave_blank_until_user_decides"
+    }
+   ],
+   "questions": [
+    {
+     "label": "Pick one project you built end to end with AI coding tools. Tell us about one moment where they saved you real time, one where they got it wrong, and how you handled it. (300 words max)",
+     "kind": "textarea",
+     "id": "80fc2ac2-03e1-41d1-857d-11b5f8e2913b",
+     "name": "80fc2ac2-03e1-41d1-857d-11b5f8e2913b",
+     "required": true,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "scaffold",
+     "scaffold": "[Situation in one sentence.] [What I did, concretely.] [Why that approach, and the second-order effect: e.g. cleaning comms noise out of field sensor data improved model accuracy more than model changes did, which meant less time retraining and more trust in detections.]",
+     "status": "NEEDS_DRAFT"
+    }
+   ],
+   "needs_confirm": [
+    {
+     "label": "Are you legally authorized to work in the United States?",
+     "profile_key": "work_authorization.authorized_to_work_us",
+     "required": true
+    }
+   ],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "required profile answers unconfirmed",
+    "required questions unanswered"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 39,
+   "company": "Saronic",
+   "title": "Forward Deployed Software Engineer",
+   "url": "https://jobs.ashbyhq.com/saronic/4bd52e96-1903-4d2a-8e04-0e4d8851059e",
+   "application_url": "https://jobs.ashbyhq.com/saronic/4bd52e96-1903-4d2a-8e04-0e4d8851059e/application",
+   "ats": "ashby",
+   "automation": "supported",
+   "status_live": "closed",
+   "live_reason": "not in Ashby public job board list",
+   "resume": {
+    "status": "matched",
+    "method": "exact",
+    "filename": "Jane_Doe_Resume_Saronic_Forward_Deployed_Software_Engineer.pdf"
+   },
+   "mapped_fields": [],
+   "eeo_fields": [],
+   "questions": [],
+   "needs_confirm": [],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "posting closed"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  },
+  {
+   "row": 41,
+   "company": "Hugging Face",
+   "title": "Senior Open-Source Python Engineer, ML Developer Tools - US Remote",
+   "url": "https://apply.workable.com/huggingface/j/F88446C814/",
+   "application_url": "https://apply.workable.com/huggingface/j/F88446C814/apply/",
+   "ats": "workable",
+   "automation": "assisted_manual",
+   "status_live": "live",
+   "live_reason": "HTTP 200",
+   "resume": {
+    "status": "matched",
+    "method": "fuzzy",
+    "filename": "Jane_Doe_Resume_Hugging_Face_Senior_Open_Source_Python_Engineer_ML_Developer_Tools_US.pdf"
+   },
+   "mapped_fields": [
+    {
+     "label": "First name",
+     "kind": "text",
+     "id": "firstname",
+     "name": "firstname",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.first_name",
+     "value": "Jane",
+     "status": "ok"
+    },
+    {
+     "label": "Last name",
+     "kind": "text",
+     "id": "lastname",
+     "name": "lastname",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.last_name",
+     "value": "Doe",
+     "status": "ok"
+    },
+    {
+     "label": "Email",
+     "kind": "email",
+     "id": "email",
+     "name": "email",
+     "required": true,
+     "options": [],
+     "profile_key": "contact.email",
+     "value": "[redacted email]",
+     "status": "ok"
+    },
+    {
+     "label": "Github profile",
+     "kind": "textarea",
+     "id": "CA_47143",
+     "name": "CA_47143",
+     "required": true,
+     "options": [],
+     "profile_key": "links.github",
+     "value": "https://github.com/janedoe",
+     "status": "ok"
+    },
+    {
+     "label": "Linkedin",
+     "kind": "textarea",
+     "id": "CA_47383",
+     "name": "CA_47383",
+     "required": true,
+     "options": [],
+     "profile_key": "links.linkedin",
+     "value": "[redacted LinkedIn]",
+     "status": "ok"
+    },
+    {
+     "label": "Cover letter",
+     "kind": "textarea",
+     "id": "cover_letter",
+     "name": "cover_letter",
+     "required": false,
+     "options": [],
+     "profile_key": "cover_letter",
+     "value": null,
+     "status": "skip_optional"
+    },
+    {
+     "label": "Expected salary",
+     "kind": "text",
+     "id": "CA_10626",
+     "name": "CA_10626",
+     "required": false,
+     "options": [],
+     "profile_key": "compensation.salary_expectation",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    },
+    {
+     "label": "How did you hear about us?",
+     "kind": "text",
+     "id": "CA_10629",
+     "name": "CA_10629",
+     "required": false,
+     "options": [],
+     "profile_key": "employment_history_questions.how_did_you_hear_default",
+     "value": null,
+     "status": "NEEDS_CONFIRM"
+    }
+   ],
+   "eeo_fields": [],
+   "questions": [
+    {
+     "label": "Summary",
+     "kind": "textarea",
+     "id": "summary",
+     "name": "summary",
+     "required": false,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "none",
+     "scaffold": null,
+     "status": "NEEDS_DRAFT"
+    },
+    {
+     "label": "Why Hugging Face, and where would you make the biggest difference in this role? Write it yourself, in your own words. We read every answer and we're after the specifics only you could give us, so generic or copy-pasted ones won't get far. \ud83e\udd17",
+     "kind": "textarea",
+     "id": "QA_12487830",
+     "name": "QA_12487830",
+     "required": true,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "none",
+     "scaffold": null,
+     "status": "NEEDS_DRAFT"
+    },
+    {
+     "label": "Share 2\u20133 of your open-source contributions with links (GitHub PRs, issues, or projects you maintain), and a quick note on your role and what each one involved. This one really matters to us, so please give it a real go. Blank or \"N/A\" answers won't move forward. Don't overthink it though, small or in-progress work is genuinely welcome, we just want to see something real.",
+     "kind": "textarea",
+     "id": "QA_12487831",
+     "name": "QA_12487831",
+     "required": true,
+     "options": [],
+     "profile_key": null,
+     "answer": null,
+     "source": "none",
+     "scaffold": null,
+     "status": "NEEDS_DRAFT"
+    }
+   ],
+   "needs_confirm": [
+    {
+     "label": "Expected salary",
+     "profile_key": "compensation.salary_expectation",
+     "required": false
+    },
+    {
+     "label": "How did you hear about us?",
+     "profile_key": "employment_history_questions.how_did_you_hear_default",
+     "required": false
+    }
+   ],
+   "dealbreakers": [],
+   "banned_term_violations": [],
+   "blockers": [
+    "required questions unanswered"
+   ],
+   "ready_for_fill": false,
+   "approved_for_submit": false
+  }
+ ],
+ "mode": "dry-run-readonly"
+}

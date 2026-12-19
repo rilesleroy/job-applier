@@ -1,0 +1,59 @@
+{
+  "_instructions": "Rules that flag hidden dealbreakers in form questions, options and posting text. severity 'block' = review before applying; 'warn' = note only. Patterns are case-insensitive regexes.",
+  "salary_floor_usd": 150000,
+  "home_location": "San Diego",
+  "rules": [
+    {
+      "id": "kubernetes_required",
+      "severity": "block",
+      "scope": ["form", "posting"],
+      "patterns": ["kubernetes", "\\bk8s\\b"],
+      "requires_required_context": true,
+      "context_patterns": ["required", "must", "experience with", "proficien", "\\byears\\b", "\\*"],
+      "message": "Asks about Kubernetes experience"
+    },
+    {
+      "id": "onsite_outside_san_diego",
+      "severity": "block",
+      "scope": ["form", "posting"],
+      "patterns": ["on-?site", "in[- ]office", "in person", "hybrid", "relocat"],
+      "unless_patterns": ["san diego", "remote"],
+      "message": "Onsite/hybrid/relocation outside San Diego"
+    },
+    {
+      "id": "relocation_required",
+      "severity": "block",
+      "scope": ["form", "posting"],
+      "patterns": ["willing to relocate", "must relocate", "relocation is required", "able to relocate"],
+      "message": "Relocation question or requirement"
+    },
+    {
+      "id": "advanced_degree_required",
+      "severity": "block",
+      "scope": ["form", "posting"],
+      "patterns": ["(master'?s|ms|m\\.s\\.|phd|ph\\.d\\.|doctorate)[^.]{0,60}(required|is required)", "(required|require)[^.]{0,40}(master'?s|phd|ph\\.d\\.|doctorate)", "do you have a (master|phd|ph\\.d)"],
+      "message": "MS/PhD required"
+    },
+    {
+      "id": "non_pacific_hours",
+      "severity": "warn",
+      "scope": ["form", "posting"],
+      "patterns": ["eastern time", "\\best\\b hours", "overlap with (est|eastern|cet|gmt)", "core hours in eastern"],
+      "message": "Non-Pacific working hours"
+    },
+    {
+      "id": "travel_outside_us",
+      "severity": "block",
+      "scope": ["form", "posting"],
+      "patterns": ["international travel", "travel (outside|abroad)", "travel to (europe|asia|canada|the uk)"],
+      "message": "International travel (cannot travel outside the US)"
+    },
+    {
+      "id": "contract_role",
+      "severity": "warn",
+      "scope": ["posting"],
+      "patterns": ["\\bcontract(-to-hire)?\\b", "\\b1099\\b"],
+      "message": "Contract role"
+    }
+  ]
+}

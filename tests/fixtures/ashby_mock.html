@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Mock Ashby application</title></head>
+<body>
+<h1 class="ashby-job-posting-heading">Senior Software Engineer</h1>
+<div class="ashby-application-form-autofill-pane"><div class="ashby-application-form-autofill-input-root">Autofill from resume <input type="file"></div></div>
+<div id="form" class="ashby-application-form-container">
+  <div class="ashby-application-form-field-entry" data-field-path="_systemfield_name"><label class="ashby-application-form-question-title _required_x" for="_systemfield_name">Name</label><input id="_systemfield_name" name="_systemfield_name" type="text" required></div>
+  <div class="ashby-application-form-field-entry" data-field-path="_systemfield_email"><label class="ashby-application-form-question-title _required_x" for="_systemfield_email">Email</label><input id="_systemfield_email" name="_systemfield_email" type="email" required></div>
+  <div class="ashby-application-form-field-entry" data-field-path="phone1"><label class="ashby-application-form-question-title" for="phone1"></label><input id="phone1" name="phone1" type="tel" placeholder="1-415-555-1234..."></div>
+  <div class="ashby-application-form-field-entry" data-field-path="_systemfield_resume"><label class="ashby-application-form-question-title _required_x" for="_systemfield_resume">Resume</label><div class="ashby-application-form-input-file"><input id="_systemfield_resume" type="file" required></div><span id="resume_name"></span></div>
+  <div class="ashby-application-form-field-entry" data-field-path="li1"><label class="ashby-application-form-question-title _required_x" for="li1">Linkedin URL</label><input id="li1" name="li1" type="text" required></div>
+  <div class="ashby-application-form-field-entry" data-field-path="auth1"><label class="ashby-application-form-question-title _required_x">Are you legally authorized to work in the United States?</label>
+    <div class="ashby-application-form-input-yesno"><button type="button" data-option="yes">Yes</button><button type="button" data-option="no">No</button><input type="checkbox" name="auth1" tabindex="-1" style="position:absolute;opacity:0"></div></div>
+  <div class="ashby-application-form-field-entry" data-field-path="q1"><label class="ashby-application-form-question-title _required_x" for="q1">Pick one project you built end to end. What happened next?</label><textarea id="q1" name="q1" required></textarea></div>
+  <div class="ashby-application-form-field-entry"><label class="ashby-application-form-question-title">Gender</label>
+    <div><label><input type="radio" name="eeoc_gender" value="Male">Male</label><label><input type="radio" name="eeoc_gender" value="Female">Female</label><label><input type="radio" name="eeoc_gender" value="Decline">Decline to self-identify</label></div></div>
+  <button type="button" class="ashby-application-form-submit-button">Submit Application</button>
+</div>
+<script>
+window.__events = [];
+window.__auth = null;
+const resumeInput = document.getElementById('_systemfield_resume');
+resumeInput.addEventListener('change', (e) => {
+  const f = e.target.files[0];
+  window.__events.push('resume_selected:' + (f ? f.name : ''));
+  document.getElementById('resume_name').textContent = f ? f.name : '';
+  // Ashby parses the resume on the server (POST) and autofills fields
+  const fd = new FormData(); if (f) fd.append('resume', f);
+  fetch('/api/parse-resume', {method: 'POST', body: fd}).catch(() => {}).finally(() => {
+    setTimeout(() => {
+      document.getElementById('_systemfield_name').value = 'Parsed Name';
+      document.getElementById('_systemfield_email').value = 'parsed@example.com';
+      window.__events.push('resume_parsed');
+    }, 600);
+  });
+});
+for (const id of ['_systemfield_name','_systemfield_email','phone1','li1','q1']) {
+  document.getElementById(id).addEventListener('input', () => window.__events.push('input:' + id));
+}
+document.querySelectorAll('.ashby-application-form-input-yesno button').forEach(b => b.addEventListener('click', () => {
+  b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', 'false'));
+  b.setAttribute('aria-pressed', 'true'); window.__auth = b.dataset.option;
+  window.__events.push('yesno:' + b.dataset.option);
+}));
+document.querySelector('.ashby-application-form-submit-button').addEventListener('click', async () => {
+  window.__events.push('submit_click');
+  await fetch('/api/application-submit', {method: 'POST', body: JSON.stringify({name: document.getElementById('_systemfield_name').value})}).catch(() => {});
+});
+</script></body></html>

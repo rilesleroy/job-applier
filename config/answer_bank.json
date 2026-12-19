@@ -1,0 +1,66 @@
+{
+  "_instructions": "Reusable answers for recurring prompts. 'approved' must be set true by you before an answer is filled without review. Answers come only from facts on your resume or notes. Never add Kubernetes, CUI, or UCSD. G2 title stays Senior Software Engineer.",
+  "entries": [
+    {
+      "id": "work_authorization",
+      "match": ["authorized to work", "legally authorized", "work authorization", "eligible to work"],
+      "profile_key": "work_authorization.authorized_to_work_us",
+      "answer": null,
+      "approved": false
+    },
+    {
+      "id": "sponsorship",
+      "match": ["sponsorship", "require visa", "visa sponsorship"],
+      "profile_key": "work_authorization.requires_sponsorship_now_or_future",
+      "answer": null,
+      "approved": false
+    },
+    {
+      "id": "clearance",
+      "match": ["security clearance", "clearance level", "active clearance", "hold a clearance"],
+      "answer": null,
+      "approved": false
+    },
+    {
+      "id": "location_remote",
+      "match": ["where are you located", "current location", "city and state", "where do you live", "located in"],
+      "answer": "I'm based in San Diego, CA, and I'm looking for remote or San Diego hybrid roles.",
+      "approved": false
+    },
+    {
+      "id": "salary_expectation",
+      "match": ["salary expectation", "desired salary", "compensation expectation", "expected compensation", "salary requirements"],
+      "profile_key": "compensation.salary_expectation",
+      "answer": null,
+      "approved": false
+    },
+    {
+      "id": "why_company_scaffold",
+      "match": ["why do you want to work", "why are you interested", "why this company", "why us", "what interests you about"],
+      "scaffold": "[One specific thing about {company} or this role's problem, taken from the posting.] [One concrete piece of my experience that maps to it, e.g. data-pipeline work in a previous role, or backend and integration work on another project.] [What I would want to own or improve here, and the downstream effect on users or the team.]",
+      "answer": null,
+      "needs_tailoring": true,
+      "approved": false
+    },
+    {
+      "id": "technical_problem_scaffold",
+      "match": ["technical problem", "challenge you", "tell us about a project", "project you built", "describe a time", "hardest bug"],
+      "scaffold": "[Situation in one sentence.] [What I did, concretely.] [Why that approach, and the second-order effect: e.g. cleaning noise out of the input data improved model accuracy more than model changes did, which meant less time retraining and more trust in detections.]",
+      "answer": null,
+      "needs_tailoring": true,
+      "approved": false
+    },
+    {
+      "id": "open_source_links",
+      "match": ["open source projects", "open-source projects", "github"],
+      "answer": "https://github.com/janedoe",
+      "approved": false
+    },
+    {
+      "id": "primary_language",
+      "match": ["primary programming language", "preferred programming language"],
+      "answer": "Python, with TypeScript for front-end and integration work.",
+      "approved": false
+    }
+  ]
+}
