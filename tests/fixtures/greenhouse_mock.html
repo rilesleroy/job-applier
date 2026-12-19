@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Mock Greenhouse application</title>
+<style>.select__menu{border:1px solid #999;background:#fff}.select__option{padding:4px;cursor:pointer}</style></head>
+<body>
+<h1>Job Application for Senior Backend Engineer at MockCo</h1>
+<form id="application-form" method="POST" action="/submit" enctype="multipart/form-data">
+  <div class="file-upload"><div id="resume_fieldset">Resume/CV* <input id="resume" type="file" class="visually-hidden"></div></div>
+  <div class="text-input-wrapper"><label for="first_name">First Name*</label><input id="first_name" type="text" aria-required="true"></div>
+  <div class="text-input-wrapper"><label for="last_name">Last Name*</label><input id="last_name" type="text" aria-required="true"></div>
+  <div class="text-input-wrapper"><label for="email">Email*</label><input id="email" type="text" aria-required="true"></div>
+  <div class="text-input-wrapper"><label for="phone">Phone</label><input id="phone" type="tel"></div>
+  <div class="text-input-wrapper"><label for="question_1">LinkedIn Profile</label><input id="question_1" type="text"></div>
+  <div class="select"><label id="q2-label" for="question_2">Will you now or in the future require sponsorship for a visa?*</label>
+    <div class="select__control"><input id="question_2" class="select__input" role="combobox" type="text" aria-required="true" autocomplete="off"><span class="select__single-value"></span></div></div>
+  <div class="select"><label id="q3-label" for="question_3">Have you previously worked at MockCo?*</label>
+    <div class="select__control"><input id="question_3" class="select__input" role="combobox" type="text" aria-required="true" autocomplete="off"><span class="select__single-value"></span></div></div>
+  <div class="text-input-wrapper"><label for="question_4">Why do you want to work at MockCo?*</label><textarea id="question_4" aria-required="true"></textarea></div>
+  <div class="select"><label for="gender">Gender</label>
+    <div class="select__control"><input id="gender" class="select__input" role="combobox" type="text" autocomplete="off"><span class="select__single-value"></span></div></div>
+  <button type="submit" id="submit_app">Submit application</button>
+</form>
+<div id="result"></div>
+<script>
+window.__events = [];
+const OPTS = {question_2: ['No', 'Yes'], question_3: ['Yes', 'No'], gender: ['Male', 'Female', 'Decline To Self Identify']};
+// resume parse simulation: fills name/email/phone after a delay (like Greenhouse autofill)
+document.getElementById('resume').addEventListener('change', (e) => {
+  window.__events.push('resume_selected:' + (e.target.files[0] ? e.target.files[0].name : ''));
+  setTimeout(() => {
+    document.getElementById('first_name').value = 'ParsedFirst';
+    document.getElementById('last_name').value = 'ParsedLast';
+    document.getElementById('email').value = 'parsed@example.com';
+    document.getElementById('phone').value = '000-000-0000';
+    window.__events.push('resume_parsed');
+  }, 800);
+});
+for (const id of ['first_name','last_name','email','phone','question_1','question_4']) {
+  document.getElementById(id).addEventListener('input', () => window.__events.push('input:' + id));
+}
+document.querySelectorAll('input[role=combobox]').forEach(inp => {
+  const open = () => {
+    closeAll();
+    const menu = document.createElement('div');
+    menu.className = 'select__menu'; menu.setAttribute('role', 'listbox');
+    OPTS[inp.id].forEach(o => {
+      const d = document.createElement('div'); d.className = 'select__option'; d.setAttribute('role', 'option'); d.textContent = o;
+      d.addEventListener('mousedown', (ev) => { ev.preventDefault();
+        inp.parentElement.querySelector('.select__single-value').textContent = o;
+        inp.dataset.value = o; inp.value = ''; window.__events.push('select:' + inp.id + '=' + o); menu.remove(); });
+      menu.appendChild(d);
+    });
+    inp.closest('.select').appendChild(menu);
+  };
+  inp.addEventListener('mousedown', open);
+  inp.addEventListener('focus', open);
+});
+function closeAll(){ document.querySelectorAll('.select__menu').forEach(m => m.remove()); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+document.getElementById('application-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  window.__events.push('submit_event');
+  const fd = new FormData(e.target);
+  await fetch('/submit', {method: 'POST', body: fd});
+  document.getElementById('result').textContent = 'submitted';
+});
+</script></body></html>

@@ -1,0 +1,59 @@
+{
+  "_instructions": "Copy to config/profile.json and fill every CONFIRM placeholder before the first real batch. Values come from your own resume. EEO/self-ID answers are never chosen by the pipeline; they stay blank unless you set them explicitly.",
+  "contact": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "full_name": "Jane Doe",
+    "preferred_name": "Jane",
+    "email": "jane@example.com",
+    "phone": "(555) 555-0100",
+    "_contact_source": "placeholder"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/example",
+    "github": "https://github.com/janedoe",
+    "website": "CONFIRM: personal site/portfolio URL, or leave empty",
+    "_links_source": "placeholder"
+  },
+  "location": {
+    "city": "San Diego",
+    "state": "CA",
+    "country": "United States",
+    "timezone": "Pacific",
+    "willing_to_relocate": "CONFIRM: yes/no",
+    "open_to_hybrid_san_diego": "CONFIRM: yes/no"
+  },
+  "work_authorization": {
+    "authorized_to_work_us": "CONFIRM: yes/no",
+    "requires_sponsorship_now_or_future": "CONFIRM: yes/no"
+  },
+  "clearance": {
+    "level": "CONFIRM: clearance level, or leave empty",
+    "status": "CONFIRM: e.g. Active",
+    "_source": "placeholder"
+  },
+  "experience": {
+    "years_total": "CONFIRM: total years of experience",
+    "current_company": "CONFIRM: current employer name to show on forms",
+    "g2_title": "Senior Software Engineer"
+  },
+  "compensation": {
+    "salary_expectation": "CONFIRM: number or range to state, e.g. $150,000+",
+    "salary_floor_usd": 150000
+  },
+  "employment_history_questions": {
+    "previously_worked_at_company_default": "CONFIRM: default answer for 'Have you previously worked at <company>?' (likely No)",
+    "subject_to_noncompete_or_restrictions": "CONFIRM: yes/no",
+    "how_did_you_hear_default": "CONFIRM: e.g. Company website / Job board"
+  },
+  "eeo_self_id": {
+    "_note": "Optional demographic questions. You decide each answer. Leave as LEAVE_BLANK to skip the field, or set the exact option text (e.g. 'Decline to self-identify').",
+    "gender": "LEAVE_BLANK",
+    "hispanic_latino": "LEAVE_BLANK",
+    "race_ethnicity": "LEAVE_BLANK",
+    "veteran_status": "LEAVE_BLANK",
+    "disability_status": "LEAVE_BLANK",
+    "pronouns": "LEAVE_BLANK"
+  },
+  "start_date_or_notice": "CONFIRM: e.g. 2 weeks"
+}
